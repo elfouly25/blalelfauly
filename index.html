@@ -40,7 +40,7 @@ h2:after{content:"";flex:1;height:1px;background:var(--line)}
 .card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(0,0,0,.1)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
 .card h3{margin:0 0 2px;font-size:18px}.meta{color:var(--muted);font-size:13px}
-.card img{width:100%;height:150px;object-fit:cover;border-radius:10px;margin-bottom:12px;border:1px solid var(--line)}
+.card img{width:100%;height:210px;object-fit:cover;object-position:top center;border-radius:10px;margin-bottom:12px;border:1px solid var(--line);background:#fff;display:block}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
 .chip{background:var(--chip);color:var(--acc);border-radius:999px;padding:2px 11px;font-size:13px}
 .links{display:flex;gap:14px;font-weight:600;font-size:14px}
@@ -89,7 +89,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0 40px;b
 <footer>© <span id="yr"></span> Blal Elfauly · Bari, Italy</footer>
 
 <script>
-const EMAIL="elfaulyblal@gmail.com",LI="https://linkedin.com/in/blal-elfouly",GH="https://github.com/elfouly25",
+const EMAIL="elfaulyblal@gmail.com",LI="https://www.linkedin.com/in/blal-elfauly/ ",GH="https://github.com/elfouly25",
 APP="https://churn-prediction-aydh3mltw2cjapw5vdwfpy.streamlit.app/",REPO="https://github.com/elfouly25/churn-prediction";
 const SK=["Python, Scikit-learn, SHAP, Streamlit, OpenCV, Pandas","PHP, Laravel, Flask, REST APIs, MVC","MySQL, SQL","Git, Bash, C++","Agile, Project coordination"];
 const D={
@@ -100,10 +100,10 @@ stats:[["7,000","customers analyzed"],["66%","churn recall"],["3","app languages
 h:["About me","Skills","Projects","Experience","Education & certifications","Get in touch"],
 about:"Software engineer with a degree in Artificial Intelligence, hands-on experience building backend systems with PHP/Laravel and Python/Flask, and applied AI work from a medical diagnostics thesis to an explainable churn-prediction system. I design MySQL databases, build RESTful APIs with MVC architecture and work in Agile teams.",
 sk:["AI & Data","Backend","Databases","Tools","Methods"],
-pj:[{t:"Customer Churn Prediction with Explainable AI",y:"2026",tg:"Python, scikit-learn, SHAP, Streamlit",img:"images/churn.png",
+pj:[{t:"Customer Churn Prediction with Explainable AI",y:"2026",tg:"Python, scikit-learn, SHAP, Streamlit",img:"images/AI_Churn_Prediction.png",
  b:["Random Forest on 7,000 telecom customers (66% recall on churners, ROC-AUC 0.82), with SHAP to explain churn drivers.","Multilingual Streamlit app (English, Italian, Arabic), deployed online."],l:[["Live demo",APP],["GitHub",REPO]]},
-{t:"Brain Disease Detection (Bachelor’s thesis, A+)",y:"2024",tg:"Artificial Intelligence, Medical diagnostics",b:["Applied AI techniques to medical diagnostics for detecting brain diseases."],l:[]},
-{t:"Professional News Portal with Admin Dashboard",y:"2024",tg:"Laravel, MySQL, Git",b:["Complete backend with Laravel (Eloquent ORM, Blade, RESTful APIs) following MVC.","Designed and managed the MySQL database."],l:[]}],
+{t:"Brain Disease Detection (Bachelor’s thesis, A+)",y:"2024",tg:"Artificial Intelligence, Medical diagnostics",img:"images/Brain_Disease_Detection.png",b:["Applied AI techniques to medical diagnostics for detecting brain diseases."],l:[]},
+{t:"Professional News Portal with Admin Dashboard",y:"2024",tg:"Laravel, MySQL, Git",img:"images/Professional_News_Portal.png",b:["Complete backend with Laravel (Eloquent ORM, Blade, RESTful APIs) following MVC.","Designed and managed the MySQL database."],l:[]}],
 ex:[["Part-Time AI Instructor","Ishcool Company (Remote)","Nov – Dec 2024",["Taught AI fundamentals and practical applications to children and young students."]],
 ["PHP Laravel Intern","Think Company, Cairo, Egypt","Aug – Sep 2024",["Built a news portal with an admin dashboard (Laravel, MySQL, REST APIs), using Git and Agile practices."]],
 ["AI Intern","NTI, Alexandria, Egypt","Jul – Aug 2023",["Worked on hands-on AI projects and collaborated with teams on complex technical challenges."]],
@@ -119,10 +119,10 @@ stats:[["7.000","clienti analizzati"],["66%","recall sul churn"],["3","lingue de
 h:["Chi sono","Competenze","Progetti","Esperienza","Istruzione e certificazioni","Contattami"],
 about:"Ingegnere software con laurea in Intelligenza Artificiale, esperienza pratica nello sviluppo di sistemi backend con PHP/Laravel e Python/Flask e lavori di IA applicata, da una tesi in diagnostica medica a un sistema di previsione del churn spiegabile. Progetto database MySQL, realizzo API RESTful con architettura MVC e lavoro in team Agile.",
 sk:["IA & Dati","Backend","Database","Strumenti","Metodologie"],
-pj:[{t:"Previsione del Churn dei Clienti con IA Spiegabile",y:"2026",tg:"Python, scikit-learn, SHAP, Streamlit",img:"images/churn.png",
+pj:[{t:"Previsione del Churn dei Clienti con IA Spiegabile",y:"2026",tg:"Python, scikit-learn, SHAP, Streamlit",img:"images/AI_Churn_Prediction.png",
  b:["Random Forest su 7.000 clienti telecom (recall 66% sui clienti a rischio, ROC-AUC 0,82), con SHAP per spiegare i fattori di abbandono.","App Streamlit multilingue (inglese, italiano, arabo), distribuita online."],l:[["Demo live",APP],["GitHub",REPO]]},
-{t:"Brain Disease Detection (Tesi di laurea, A+)",y:"2024",tg:"Intelligenza Artificiale, Diagnostica medica",b:["Applicazione di tecniche di IA alla diagnostica medica per il rilevamento di malattie cerebrali."],l:[]},
-{t:"Portale di Notizie con Dashboard Amministrativa",y:"2024",tg:"Laravel, MySQL, Git",b:["Backend completo con Laravel (Eloquent ORM, Blade, API RESTful) con architettura MVC.","Progettazione e gestione del database MySQL."],l:[]}],
+{t:"Brain Disease Detection (Tesi di laurea, A+)",y:"2024",tg:"Intelligenza Artificiale, Diagnostica medica",img:"images/Brain_Disease_Detection.png",b:["Applicazione di tecniche di IA alla diagnostica medica per il rilevamento di malattie cerebrali."],l:[]},
+{t:"Portale di Notizie con Dashboard Amministrativa",y:"2024",tg:"Laravel, MySQL, Git",img:"images/Professional_News_Portal.png",b:["Backend completo con Laravel (Eloquent ORM, Blade, API RESTful) con architettura MVC.","Progettazione e gestione del database MySQL."],l:[]}],
 ex:[["Istruttore Part-Time di IA","Ishcool Company (Remoto)","Nov – Dic 2024",["Insegnamento dei fondamenti dell’IA e delle sue applicazioni a bambini e giovani studenti."]],
 ["Tirocinante PHP Laravel","Think Company, Il Cairo, Egitto","Ago – Set 2024",["Sviluppo di un portale di notizie con dashboard amministrativa (Laravel, MySQL, API REST), con Git e pratiche Agile."]],
 ["Tirocinante IA","NTI, Alessandria d’Egitto, Egitto","Lug – Ago 2023",["Progetti pratici di IA e collaborazione con i team su sfide tecniche complesse."]],
@@ -143,7 +143,7 @@ function render(l){
  ["about","skills","projects","exp","edu","contact"].forEach((k,i)=>$("h-"+k).textContent=d.h[i]);
  $("about-t").textContent=d.about;
  $("sk").innerHTML=d.sk.map((k,i)=>`<b>${k}</b><div class="chips" style="margin:0">${SK[i].split(", ").map(x=>`<span class="chip">${x}</span>`).join("")}</div>`).join("");
- $("pj").innerHTML=d.pj.map(p=>`<div class="card">${p.img?`<img src="${p.img}" alt="" onerror="this.remove()">`:""}<h3>${p.t}</h3><div class="meta">${p.y}</div><div class="chips">${p.tg.split(", ").map(x=>`<span class="chip">${x}</span>`).join("")}</div>${ul(p.b)}${p.l.length?`<div class="links" style="margin-top:12px">${p.l.map(x=>`<a href="${x[1]}" target="_blank" rel="noopener">${x[0]} ↗</a>`).join("")}</div>`:""}</div>`).join("");
+ $("pj").innerHTML=d.pj.map(p=>`<div class="card">${p.img?`<a href="${p.img}" target="_blank" rel="noopener"><img src="${p.img}" alt="${p.t}" onerror="this.parentNode.remove()"></a>`:""}<h3>${p.t}</h3><div class="meta">${p.y}</div><div class="chips">${p.tg.split(", ").map(x=>`<span class="chip">${x}</span>`).join("")}</div>${ul(p.b)}${p.l.length?`<div class="links" style="margin-top:12px">${p.l.map(x=>`<a href="${x[1]}" target="_blank" rel="noopener">${x[0]} ↗</a>`).join("")}</div>`:""}</div>`).join("");
  $("ex").innerHTML=d.ex.map(e=>`<div class="it"><h3>${e[0]}</h3><div class="meta">${e[1]} · ${e[2]}</div>${ul(e[3])}</div>`).join("");
  const e=d.ed;
  $("ed").innerHTML=`<div class="card"><h3>${e.t}</h3><div class="meta">${e.o}</div>${ul(e.c)}</div><div class="card"><h3>${e.vt}</h3>${ul(e.v)}</div>`;
